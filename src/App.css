@@ -40,3 +40,32 @@
 .read-the-docs {
   color: #888;
 }
+
+
+/* Define default (light) theme variables */
+:root {
+  --background-color: #ffffff;
+  --text-color: #333333;
+  --header-background: #f0f0f0;
+}
+
+/* Define dark theme variables */
+body.dark {
+  --background-color: #121212;
+  --text-color: #e0e0e0;
+  --header-background: #1e1e1e;
+}
+
+/* Apply the variables to your elements */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.App-header {
+  background-color: var(--header-background);
+  color: var(--text-color);
+  padding: 20px;
+  text-align: center;
+}

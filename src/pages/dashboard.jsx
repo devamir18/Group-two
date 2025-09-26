@@ -12,14 +12,6 @@ export default function Dashboard({ darkMode, setDarkMode }) {
   const [selectedCategory, setSelectedCategory] = useState("All"); 
 
   const navigate = useNavigate();
-
-  // Fetch books from backend
-  // useEffect(() => {
-  //   fetch("http://localhost:5000/api/books")
-  //     .then((res) => res.json())
-  //     .then((data) => setBooks(data))
-  //     .catch((err) => console.error("Error fetching books:", err));
-  // }, []);
           
     useEffect(() => {
     const fetchBooks = async () => {
